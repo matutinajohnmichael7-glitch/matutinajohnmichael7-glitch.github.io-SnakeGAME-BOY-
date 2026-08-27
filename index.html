@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nen10Tho — Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- START SCREEN -->
+    <section id="startScreen" class="screen">
+        <div class="panel">
+            <h1>SNAKE GAME</h1>
+            <p class="subtitle">NEN10THO VINTAGE EDITION</p>
+            <label for="snakeName">TYPE YOUR SNAKE NAME:</label>
+            <input id="snakeName" type="text" maxlength="10" placeholder="NAME OPTIONAL" autocomplete="off" spellcheck="false">
+            <div class="nameCounter"><span id="nameCount">0</span>/10</div>
+            <button id="startButton" type="button">START GAME</button>
+            <p class="controls">↑ ↓ ← → &nbsp; MOVE<br>ESC &nbsp; PAUSE</p>
+        </div>
+    </section>
+
+    <!-- GAME -->
+    <main id="gameContainer" class="hidden">
+        <header class="gameHeader">
+            <div class="playerBox">
+                <span class="smallLabel">SNAKE</span>
+                <span id="playerName">PLAYER</span>
+            </div>
+            <div class="scoreBox">
+                <span class="smallLabel">SCORE</span>
+                <span id="score">0</span>
+            </div>
+        </header>
+        <div id="gameWrapper">
+            <canvas id="gameCanvas" width="640" height="640"></canvas>
+        </div>
+        <div class="bottomInfo">
+            <span>↑ ↓ ← → MOVE</span>
+            <span>ESC PAUSE</span>
+        </div>
+    </main>
+
+    <!-- GAME OVER -->
+    <section id="gameOverScreen" class="screen hidden">
+        <div class="panel gameOverPanel">
+            <div class="skull">☠</div>
+            <h1>GAME OVER</h1>
+            <p id="deathMessage">YOUR SNAKE HAS FALLEN.</p>
+            <div class="finalStats">
+                <div>
+                    <span>NAME</span>
+                    <strong id="finalName">PLAYER</strong>
+                </div>
+                <div>
+                    <span>SCORE</span>
+                    <strong id="finalScore">0</strong>
+                </div>
+            </div>
+            <button id="restartButton" type="button">PLAY AGAIN</button>
+        </div>
+    </section>
+
+    <!-- PAUSE -->
+    <div id="pauseOverlay" class="hidden">
+        <div class="pauseBox">
+            <h2>PAUSED</h2>
+            <p>PRESS ESC TO CONTINUE</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="official-footer">
+        <p>GitHub: <a href="https://github.com/matutinajohnmichael7-glitch/SnakeGAME-BOY" target="_blank">matutinajohnmichael7-glitch/SnakeGAME-BOY</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
